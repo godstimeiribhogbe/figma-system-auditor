@@ -1,0 +1,14 @@
+# Web Dashboard User Interface framework
+streamlit>=1.35.0
+
+# Asynchronous HTTP network client to talk to Figma
+httpx>=0.27.0
+
+# Schema definition and data validation
+pydantic>=2.7.0
+
+# Official Google GenAI SDK for Gemini 2.5 Flash
+google-genai>=0.1.1
+
+# Interactive data tables
+pandas>=2.2.0
